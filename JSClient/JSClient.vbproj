@@ -47,17 +47,27 @@
   <PropertyGroup>
     <OptionInfer>On</OptionInfer>
   </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>icon1.ico</ApplicationIcon>
+  </PropertyGroup>
   <ItemGroup>
+    <Reference Include="Newtonsoft.Json, Version=12.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.12.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
     <Reference Include="System" />
     <Reference Include="System.Data" />
     <Reference Include="System.Deployment" />
     <Reference Include="System.Drawing" />
     <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xaml" />
     <Reference Include="System.Xml" />
     <Reference Include="System.Core" />
     <Reference Include="System.Xml.Linq" />
     <Reference Include="System.Data.DataSetExtensions" />
     <Reference Include="System.Net.Http" />
+    <Reference Include="WindowsBase" />
   </ItemGroup>
   <ItemGroup>
     <Import Include="Microsoft.VisualBasic" />
@@ -73,11 +83,131 @@
     <Import Include="System.Threading.Tasks" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Form1.vb">
+    <Compile Include="Denbun_C.vb" />
+    <Compile Include="F000_選択ButtonEventArgs.vb" />
+    <Compile Include="F101_SendDataEventArgs.vb" />
+    <Compile Include="F102_SendDataEventArgs.vb" />
+    <Compile Include="F103_SendDataEventArgs.vb" />
+    <Compile Include="JSON\S_採点結果_BR2_J.vb" />
+    <Compile Include="JSON\S_採点結果_J.vb" />
+    <Compile Include="JSON\S_採点結果_V2_J.vb" />
+    <Compile Include="LOG_C.vb" />
+    <Compile Include="Parm_C.vb" />
+    <Compile Include="ReceivedDataEventArgs.vb" />
+    <Compile Include="システム設定ファイル.vb" />
+    <Compile Include="ジャッジリスト_C.vb" />
+    <Compile Include="ヒート情報_C.vb" />
+    <Compile Include="画面\F011_Judge選択画面.Designer.vb">
+      <DependentUpon>F011_Judge選択画面.vb</DependentUpon>
+    </Compile>
+    <Compile Include="画面\F011_Judge選択画面.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Form1.Designer.vb">
-      <DependentUpon>Form1.vb</DependentUpon>
+    <Compile Include="画面\F021_区分選択画面.Designer.vb">
+      <DependentUpon>F021_区分選択画面.vb</DependentUpon>
+    </Compile>
+    <Compile Include="画面\F021_区分選択画面.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="画面\F101_AJSジャッジ画面.Designer.vb">
+      <DependentUpon>F101_AJSジャッジ画面.vb</DependentUpon>
+    </Compile>
+    <Compile Include="画面\F101_AJSジャッジ画面.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="画面\F102BM_ブックマーク確認.Designer.vb">
+      <DependentUpon>F102BM_ブックマーク確認.vb</DependentUpon>
+    </Compile>
+    <Compile Include="画面\F102BM_ブックマーク確認.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="画面\F102_AJS減点画面.Designer.vb">
+      <DependentUpon>F102_AJS減点画面.vb</DependentUpon>
+    </Compile>
+    <Compile Include="画面\F102_AJS減点画面.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="画面\F1032_BR_PCS.Designer.vb">
+      <DependentUpon>F1032_BR_PCS.vb</DependentUpon>
+    </Compile>
+    <Compile Include="画面\F1032_BR_PCS.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="画面\F1032_BRジャッジ画面02.Designer.vb">
+      <DependentUpon>F1032_BRジャッジ画面02.vb</DependentUpon>
+    </Compile>
+    <Compile Include="画面\F1032_BRジャッジ画面02.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="画面\F103_BRジャッジ画面.Designer.vb">
+      <DependentUpon>F103_BRジャッジ画面.vb</DependentUpon>
+    </Compile>
+    <Compile Include="画面\F103_BRジャッジ画面.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="画面\F104WPF_BRジャッジ画面V3.xaml.vb">
+      <DependentUpon>F104WPF_BRジャッジ画面V3.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="画面\F104_BRジャッジ画面V3.Designer.vb">
+      <DependentUpon>F104_BRジャッジ画面V3.vb</DependentUpon>
+    </Compile>
+    <Compile Include="画面\F104_BRジャッジ画面V3.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="画面\F105_BRジャッジ画面Preselection.Designer.vb">
+      <DependentUpon>F105_BRジャッジ画面Preselection.vb</DependentUpon>
+    </Compile>
+    <Compile Include="画面\F105_BRジャッジ画面Preselection.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="画面\F111A_PDJジャッジ画面.Designer.vb">
+      <DependentUpon>F111A_PDJジャッジ画面.vb</DependentUpon>
+    </Compile>
+    <Compile Include="画面\F111A_PDJジャッジ画面.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="画面\F111_PDJジャッジ画面.Designer.vb">
+      <DependentUpon>F111_PDJジャッジ画面.vb</DependentUpon>
+    </Compile>
+    <Compile Include="画面\F111_PDJジャッジ画面.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="画面\F112_PDJ減点画面.Designer.vb">
+      <DependentUpon>F112_PDJ減点画面.vb</DependentUpon>
+    </Compile>
+    <Compile Include="画面\F112_PDJ減点画面.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="画面\F113_PDJ技術画面.Designer.vb">
+      <DependentUpon>F113_PDJ技術画面.vb</DependentUpon>
+    </Compile>
+    <Compile Include="画面\F113_PDJ技術画面.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="画面\F201_チェック法画面.Designer.vb">
+      <DependentUpon>F201_チェック法画面.vb</DependentUpon>
+    </Compile>
+    <Compile Include="画面\F201_チェック法画面.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="画面\F211_順位法画面1.Designer.vb">
+      <DependentUpon>F211_順位法画面1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="画面\F211_順位法画面1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="画面\SendDialog.Designer.vb">
+      <DependentUpon>SendDialog.vb</DependentUpon>
+    </Compile>
+    <Compile Include="画面\SendDialog.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TCPClient.vb" />
+    <Compile Include="画面\F001_Main.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="画面\F001_Main.Designer.vb">
+      <DependentUpon>F001_Main.vb</DependentUpon>
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="My Project\AssemblyInfo.vb" />
@@ -95,13 +225,76 @@
       <DependentUpon>Settings.settings</DependentUpon>
       <DesignTimeSharedInput>True</DesignTimeSharedInput>
     </Compile>
+    <Compile Include="画面\T1032_BRテスト画面.Designer.vb">
+      <DependentUpon>T1032_BRテスト画面.vb</DependentUpon>
+    </Compile>
+    <Compile Include="画面\T1032_BRテスト画面.vb">
+      <SubType>Form</SubType>
+    </Compile>
   </ItemGroup>
   <ItemGroup>
+    <EmbeddedResource Include="画面\F011_Judge選択画面.resx">
+      <DependentUpon>F011_Judge選択画面.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="画面\F021_区分選択画面.resx">
+      <DependentUpon>F021_区分選択画面.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="画面\F101_AJSジャッジ画面.resx">
+      <DependentUpon>F101_AJSジャッジ画面.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="画面\F102BM_ブックマーク確認.resx">
+      <DependentUpon>F102BM_ブックマーク確認.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="画面\F102_AJS減点画面.resx">
+      <DependentUpon>F102_AJS減点画面.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="画面\F1032_BR_PCS.resx">
+      <DependentUpon>F1032_BR_PCS.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="画面\F1032_BRジャッジ画面02.resx">
+      <DependentUpon>F1032_BRジャッジ画面02.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="画面\F103_BRジャッジ画面.resx">
+      <DependentUpon>F103_BRジャッジ画面.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="画面\F104_BRジャッジ画面V3.resx">
+      <DependentUpon>F104_BRジャッジ画面V3.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="画面\F105_BRジャッジ画面Preselection.resx">
+      <DependentUpon>F105_BRジャッジ画面Preselection.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="画面\F111A_PDJジャッジ画面.resx">
+      <DependentUpon>F111A_PDJジャッジ画面.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="画面\F111_PDJジャッジ画面.resx">
+      <DependentUpon>F111_PDJジャッジ画面.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="画面\F112_PDJ減点画面.resx">
+      <DependentUpon>F112_PDJ減点画面.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="画面\F113_PDJ技術画面.resx">
+      <DependentUpon>F113_PDJ技術画面.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="画面\F201_チェック法画面.resx">
+      <DependentUpon>F201_チェック法画面.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="画面\F211_順位法画面1.resx">
+      <DependentUpon>F211_順位法画面1.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="画面\SendDialog.resx">
+      <DependentUpon>SendDialog.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="画面\F001_Main.resx">
+      <DependentUpon>F001_Main.vb</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="My Project\Resources.resx">
       <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.vb</LastGenOutput>
       <CustomToolNamespace>My.Resources</CustomToolNamespace>
       <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="画面\T1032_BRテスト画面.resx">
+      <DependentUpon>T1032_BRテスト画面.vb</DependentUpon>
     </EmbeddedResource>
   </ItemGroup>
   <ItemGroup>
@@ -115,6 +308,16 @@
       <LastGenOutput>Settings.Designer.vb</LastGenOutput>
     </None>
     <None Include="App.config" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="icon1.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <Page Include="画面\F104WPF_BRジャッジ画面V3.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
 </Project>

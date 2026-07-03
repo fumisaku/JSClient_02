@@ -1,0 +1,509 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+JSClient
+</name>
+</assembly>
+<members>
+<member name="T:JSClient.My.Resources.Resources">
+<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member>
+<member name="P:JSClient.My.Resources.Resources.ResourceManager">
+<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member>
+<member name="P:JSClient.My.Resources.Resources.Culture">
+<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member>
+<member name="M:JSClient.Denbun_C.AddMsg(System.String)">
+ 電文を受け取る>
+  
+</member>
+<member name="M:JSClient.Denbun_C.ANSKUBUN(System.Object)">
+ 
+ 現在採点可能な区分とジャッジリストの要求
+ 
+</member>
+<member name="M:JSClient.Denbun_C.ANSHEAT(System.Object)">
+ 
+ 採点用ヒート表
+ 
+</member>
+<member name="M:JSClient.LOG_C.#ctor">
+
+  コンストラクタ
+ 
+</member>
+<member name="M:JSClient.LOG_C.SetLogLevel(System.Int32)">
+
+  ログレベルをセット
+ 
+</member>
+<member name="M:JSClient.LOG_C.CreateFile">
+
+  ファイル作成
+ 
+</member>
+<member name="M:JSClient.LOG_C.LogAdd(System.Object,System.Object)">
+
+  ログを追加する
+  
+</member>
+<member name="M:JSClient.LOG_C.Set_ON">
+
+  ログ開始FLAGをON
+  
+</member>
+<member name="M:JSClient.LOG_C.Set_OFF">
+
+  ログ開始FLAGをOFF
+  
+</member>
+<member name="M:JSClient.システム設定ファイル.FileRead">
+ 読込み
+ 
+</member>
+<member name="M:JSClient.F011_Judge選択画面.DoDisposeMe">
+ 自分をDisposeにする
+  
+</member>
+<member name="M:JSClient.F021_区分選択画面.DoDisposeMe">
+ 自分をDisposeにする
+  
+</member>
+<member name="F:JSClient.F101_AJSジャッジ画面.PCS色">
+PCSの色
+
+</member>
+<member name="M:JSClient.F101_AJSジャッジ画面.Get_PCSText(System.String)">
+ PCS番号を渡すと、PCSの文字列を返す（８つのパネル用）
+ 
+ 
+</member>
+<member name="M:JSClient.F101_AJSジャッジ画面.Control配列作成">
+ コントロールを配列に格納
+ 
+</member>
+<member name="F:JSClient.F101_AJSジャッジ画面.PB_点数_List">
+  点数ボタンを配列に格納
+ 
+</member>
+<member name="M:JSClient.F101_AJSジャッジ画面.PB_点数_Button_Click(System.Object,System.EventArgs)">
+ 点数ボタンが押された時の処理
+ 
+</member>
+<member name="M:JSClient.F101_AJSジャッジ画面.LB_得点_Changed(System.Object,System.EventArgs)">
+ 得点が更新されたときの処理
+ 
+</member>
+<member name="M:JSClient.F101_AJSジャッジ画面.DoDisposeMe">
+ 自分をDisposeにする
+  
+</member>
+<member name="M:JSClient.F102BM_ブックマーク確認.DoDisposeMe">
+ 自分をDisposeにする
+  
+</member>
+<member name="M:JSClient.F102_AJS減点画面.Control配列作成">
+ コントロールを配列に格納
+ 
+</member>
+<member name="M:JSClient.F102_AJS減点画面.PB_点数_Button_Click(System.Object,System.EventArgs)">
+ 点数ボタンが押された時の処理
+ 
+</member>
+<member name="M:JSClient.F102_AJS減点画面.DoDisposeMe">
+ 自分をDisposeにする
+  
+</member>
+<member name="M:JSClient.F1032_BRジャッジ画面02.DoDisposeMe">
+ 自分をDisposeにする
+  
+</member>
+<member name="F:JSClient.F103_BRジャッジ画面.PCS色">
+PCSの色
+
+</member>
+<member name="M:JSClient.F103_BRジャッジ画面.Get_PCSText(System.String)">
+ PCS番号を渡すと、PCSの文字列を返す（８つのパネル用）
+ 
+ 
+</member>
+<member name="M:JSClient.F103_BRジャッジ画面.Control配列作成">
+ コントロールを配列に格納
+ 
+</member>
+<member name="F:JSClient.F103_BRジャッジ画面.PB_点数_List">
+  点数ボタンを配列に格納
+ 
+</member>
+<member name="M:JSClient.F103_BRジャッジ画面.PB_点数_Button_Click(System.Object,System.EventArgs)">
+ 点数ボタンが押された時の処理
+ 
+</member>
+<member name="M:JSClient.F103_BRジャッジ画面.LB_得点_Changed(System.Object,System.EventArgs)">
+ 得点が更新されたときの処理
+ 
+</member>
+<member name="M:JSClient.F103_BRジャッジ画面.DoDisposeMe">
+ 自分をDisposeにする
+  
+</member>
+<member name="T:JSClient.F104WPF_BRジャッジ画面V3">
+<summary>
+F104WPF_BRジャッジ画面V3
+</summary>
+</member>
+<member name="M:JSClient.F104WPF_BRジャッジ画面V3.DoDisposeMe">
+ 自分をDisposeにする
+  
+</member>
+<member name="M:JSClient.F104WPF_BRジャッジ画面V3.InitializeComponent">
+<summary>
+InitializeComponent
+</summary>
+</member>
+<member name="M:JSClient.F104_BRジャッジ画面V3.DoDisposeMe">
+ 自分をDisposeにする
+  
+</member>
+<member name="M:JSClient.F201_チェック法画面.DoDisposeMe">
+ 自分をDisposeにする
+  
+</member>
+<member name="M:JSClient.F211_順位法画面1.DoDisposeMe">
+ 自分をDisposeにする
+  
+</member>
+<member name="M:JSClient.SendDialog.SendDialog_Load(System.Object,System.EventArgs)">
+ コンストラクタ
+  
+</member>
+<member name="M:JSClient.SendDialog.closewindows">
+ 閉じる
+  
+</member>
+<member name="M:JSClient.SendDialog.DoDisposeMe">
+ 自分をDisposeにする
+  
+</member>
+<member name="F:JSClient.TCPClient._socket">
+ 
+</member>
+<member name="F:JSClient.TCPClient.receivedBytes">
+ 受信したデータ    ''' 
+</member>
+<member name="F:JSClient.TCPClient._localEndPoint">
+ ローカルエンド
+</member>
+<member name="F:JSClient.TCPClient._remoteEndPoint">
+ リモートエンド
+</member>
+<member name="M:JSClient.TCPClient.#ctor(JSClient.Parm_C)">
+ コンストラクタ
+
+</member>
+<member name="M:JSClient.TCPClient.Initialize">
+ 初期化
+
+</member>
+<member name="M:JSClient.TCPClient.Connect(System.String,System.Int32)">
+ サーバーに接続する
+ 
+</member>
+<member name="M:JSClient.TCPClient.StartReceive">
+ 非同期データ受信を開始する>
+ 
+</member>
+<member name="M:JSClient.TCPClient.ReceiveDataCallback(System.IAsyncResult)">
+ 非同期データ受信のコールバック
+ 
+</member>
+<member name="M:JSClient.TCPClient.Send(System.String)">
+ サーバーにデータを送信する
+  
+</member>
+<member name="M:JSClient.TCPClient.Close">
+ 切断する
+  
+</member>
+<member name="P:JSClient.TCPClient.IsClosed">
+ 閉じているか？
+ 
+</member>
+<member name="E:JSClient.TCPClient.ReceivedData">
+  データを受信した。 
+ 
+</member>
+<member name="E:JSClient.TCPClient.Connected">
+ サーバーに接続した
+ 
+</member>
+<member name="E:JSClient.TCPClient.Disconnected">
+ サーバーから切断された、あるいは切断した
+ 
+</member>
+<member name="M:JSClient.F001_Main.F001_Main_Load(System.Object,System.EventArgs)">
+ 
+ コンストラクタ
+ 
+</member>
+<member name="M:JSClient.F001_Main.Send_REQKUBUN(System.Boolean)">
+  サーバーへREQKUBUNを送信
+
+</member>
+<member name="M:JSClient.F001_Main.Send_REQHEAT(System.Object,System.Object,System.Object)">
+  サーバーへREQHEATを送信
+
+</member>
+<member name="M:JSClient.F001_Main.Send_SNDRESLT(JSClient.F101_SendDataEventArgs)">
+  サーバーへSNDRESLTを送信
+
+</member>
+<member name="M:JSClient.F001_Main.Send_SNDTEMP(JSClient.F101_SendDataEventArgs)">
+
+</member>
+<member name="M:JSClient.F001_Main.Send_SNDTEMP_減点(JSClient.F102_SendDataEventArgs)">
+
+</member>
+<member name="M:JSClient.F001_Main.Send_SNDRESLT_J(JSClient.S_採点結果_J)">
+  サーバーへSNDRESLT_J(JSON)を送信
+
+</member>
+<member name="M:JSClient.F001_Main.PB_Reconnect_Click(System.Object,System.EventArgs)">
+ Recconectボタンの押下
+
+</member>
+<member name="M:JSClient.F001_Main.F011_ジャッジ選択画面の表示(JSClient.Denbun_C)">
+ F011_ジャッジ選択画面の表示
+ 
+</member>
+<member name="M:JSClient.F001_Main.F021_区分選択画面の表示(JSClient.Denbun_C,System.String)">
+ F021_区分選択画面の表示
+
+</member>
+<member name="M:JSClient.F001_Main.F101_AJSジャッジ画面の表示(JSClient.Denbun_C)">
+ F101_AJSジャッジ画面の表示
+ 
+</member>
+<member name="M:JSClient.F001_Main.F102_AJS減点画面の表示(JSClient.Denbun_C)">
+ F102_AJS減点画面の表示
+ 
+</member>
+<member name="M:JSClient.F001_Main.F103_BRジャッジ画面の表示(JSClient.Denbun_C)">
+ F103_BRジャッジ画面の表示
+ 
+</member>
+<member name="M:JSClient.F001_Main.F1032_BRジャッジ画面の表示(JSClient.S_採点結果_BR2_J)">
+ F1032_BRジャッジ画面 Ver2 の表示
+ 
+</member>
+<member name="M:JSClient.F001_Main.F104_BRジャッジ画面V3の表示(JSClient.S_採点結果_BR2_J)">
+ F104_BRジャッジ画面V3 の表示
+ 
+</member>
+<member name="M:JSClient.F001_Main.T1032_BRジャッジ画面の表示(JSClient.S_採点結果_BR2_J)">
+ T1032 ブレイキンテストモード画面の表示
+ 
+</member>
+<member name="M:JSClient.F001_Main.F102BM_ブックマーク画面の表示(System.String)">
+ F102_BM画面の表示
+ 
+</member>
+<member name="M:JSClient.F001_Main.ブックマーク有り通知">
+ F102でブックマーク有の場合、減点確認中の背景の色を変える
+ 
+</member>
+<member name="M:JSClient.F001_Main.DoCloseMe">
+ Main画面を非表示にする
+  
+</member>
+<member name="M:JSClient.F001_Main.DoDisposeMe">
+ Main画面をDisposeにする
+  
+</member>
+<member name="M:JSClient.F001_Main.DoCloseDialog">
+ SendDialogを閉じる
+  
+</member>
+<member name="M:JSClient.F001_Main.server_ReceivedData(System.Object,JSClient.ReceivedDataEventArgs)">
+ サーバーからデータを受信した時
+
+</member>
+<member name="M:JSClient.F001_Main.Timer_sendTimeout_Tick(System.Object,System.EventArgs)">
+ 送信タイムアウトが発生した時
+
+</member>
+<member name="M:JSClient.F001_Main.F011_CloseButtton(System.Object,System.EventArgs)">
+ F011で、Closeボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.F011_再読込Buttton(System.Object,System.EventArgs)">
+ F011で、再読込みボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.F011_選択ボタン(System.Object,JSClient.F000_選択ButtonEventArgs)">
+ F011で、選択ボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.F021_CloseButtton(System.Object,System.EventArgs)">
+ F021で、Closeボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.F021_再読込Buttton(System.Object,System.EventArgs)">
+ F021で、再読込ボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.F021_選択ボタン(System.Object,JSClient.F000_選択ButtonEventArgs)">
+ F021で、選択ボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.F101_Sendボタン(System.Object,JSClient.F101_SendDataEventArgs)">
+ F101で、Sendボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.F101_SendTemp(System.Object,JSClient.F101_SendDataEventArgs)">
+ F101で、点数ボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.F101_HELPボタン(System.Object,System.EventArgs)">
+ F101で、ヘルプボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.F101_BMボタン(System.Object,System.EventArgs)">
+ F101で、ブックマークボタン押された
+
+</member>
+<member name="M:JSClient.F001_Main.F101_Closeボタン(System.Object,System.EventArgs)">
+ F101で、Closeボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.F102_Sendボタン(System.Object,JSClient.F102_SendDataEventArgs)">
+ F102（減点）で、Sendボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.F102_SendTemp(System.Object,JSClient.F102_SendDataEventArgs)">
+ F102（減点）で、ボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.F102_Closeボタン(System.Object,System.EventArgs)">
+ F102（減点）で、Closeボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.F102_タイマーボタン(System.Object,System.EventArgs)">
+ F102（減点）で、タイマーボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.F102_減点確認ボタン(System.Object,JSClient.F102_SendDataEventArgs)">
+ F102（減点）で、減点確認中が押された
+
+</member>
+<member name="M:JSClient.F001_Main.F102_HELPボタン(System.Object,System.EventArgs)">
+ F102（減点）で、ヘルプボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.F102BM_Closeボタン(System.Object,System.EventArgs)">
+ F102BM（減点 ブックマーク画面）で、Closeボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.F103_Sendボタン(System.Object,JSClient.F103_SendDataEventArgs)">
+ F103(BR)で、Sendボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.F103_SendTemp(System.Object,JSClient.F103_SendDataEventArgs)">
+ F103(BR)で、点数ボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.F103_HELPボタン(System.Object,System.EventArgs)">
+ F103(BR)で、ヘルプボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.F103_Closeボタン(System.Object,System.EventArgs)">
+ F103(BR)で、Closeボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.F1032_Sendボタン(System.Object,JSClient.S_採点結果_BR2_J)">
+ F1032(BR)で、Sendボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.F1032_SendTemp(System.Object,JSClient.S_採点結果_BR2_J)">
+ F1032(BR)で、点数ボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.F1032_HELPボタン(System.Object,JSClient.S_採点結果_BR2_J)">
+ F1032(BR)で、ヘルプボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.F1032_Closeボタン(System.Object,System.EventArgs)">
+ F1032(BR)で、Closeボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.T1032_Sendボタン(System.Object,JSClient.S_採点結果_BR2_J)">
+ T1032(BR)で、Sendボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.T1032_Closeボタン(System.Object,System.EventArgs)">
+ T1032(BR)で、Closeボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.F104_Sendボタン(System.Object,JSClient.S_採点結果_BR2_J)">
+ F104(BR)で、Sendボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.F104_SendTemp(System.Object,JSClient.S_採点結果_BR2_J)">
+ F104(BR)で、点数ボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.F104_HELPボタン(System.Object,JSClient.S_採点結果_BR2_J)">
+ F104(BR)で、ヘルプボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.F104_Closeボタン(System.Object,System.EventArgs)">
+ F104(BR)で、Closeボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.F201_Sendボタン(System.Object,JSClient.S_採点結果_J)">
+ F201で、Sendボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.F201_SendTemp(System.Object,JSClient.S_採点結果_J)">
+ F201で、点数ボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.F201_HELPボタン(System.Object,System.EventArgs)">
+ F201で、ヘルプボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.F201_Closeボタン(System.Object,System.EventArgs)">
+ F201で、Closeボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.F211_Sendボタン(System.Object,JSClient.S_採点結果_J)">
+ F211で、Sendボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.F211_SendTemp(System.Object,JSClient.S_採点結果_J)">
+ F211で、点数ボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.F211_HELPボタン(System.Object,System.EventArgs)">
+ F211で、ヘルプボタンが押された
+
+</member>
+<member name="M:JSClient.F001_Main.F211_Closeボタン(System.Object,System.EventArgs)">
+ F211で、Closeボタンが押された
+
+</member>
+<member name="M:JSClient.T1032_BRテスト画面.DoDisposeMe">
+ 自分をDisposeにする
+  
+</member>
+</members>
+</doc>

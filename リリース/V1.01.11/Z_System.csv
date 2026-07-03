@@ -1,0 +1,15 @@
+[GM_IPAddress]
+127.0.0.1
+[GM_Port]
+2345
+[端末名]
+PC01
+[GMData_Path]
+C:\Users\IBM_ADMIN\Box Sync\90_JDSF\08_新審判基準委員会\40_総合支援システム\TestData
+[ジャッジボタン]
+1
+[右赤モード]
+// 0: 通常　　1: 右が赤
+0
+[テストモード]
+0

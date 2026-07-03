@@ -32,7 +32,7 @@ Namespace My
 
         <Global.System.Diagnostics.DebuggerStepThroughAttribute()> _
         Protected Overrides Sub OnCreateMainForm()
-            Me.MainForm = Global.JSClient.Form1
+            Me.MainForm = Global.JSClient.F001_Main
         End Sub
     End Class
 End Namespace

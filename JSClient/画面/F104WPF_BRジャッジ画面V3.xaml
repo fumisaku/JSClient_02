@@ -1,0 +1,127 @@
+﻿<Window x:Class="F104WPF_BRジャッジ画面V3"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:JSClient"
+             Closing="Window_Closing"
+             mc:Ignorable="d" 
+             d:DesignHeight="892" d:DesignWidth="1746" Background="{DynamicResource {x:Static SystemColors.ControlLightLightBrushKey}}" BorderBrush="{DynamicResource {x:Static SystemColors.GradientActiveCaptionBrushKey}}">
+    <Grid Background="{DynamicResource {x:Static SystemColors.ControlBrushKey}}">
+        <Label Name ="LB_区分名" Content="BBoy Final" HorizontalAlignment="Left" Height="34" Margin="87,10,0,0" VerticalAlignment="Top"  HorizontalContentAlignment="Center" Width="585" Background="{DynamicResource {x:Static SystemColors.WindowBrushKey}}" FontSize="16"/>
+        <Label Name="LB_種目名" Content="1R - 2R" HorizontalAlignment="Left" Height="34" Margin="694,10,0,0" VerticalAlignment="Top"  HorizontalContentAlignment="Center" Width="585" Background="{DynamicResource {x:Static SystemColors.WindowBrushKey}}" FontSize="16"/>
+        <Label Name="LB_Judge" Content="A ジャッジ 太郎" HorizontalAlignment="Left" Height="34" Margin="1284,10,0,0" VerticalAlignment="Top"  HorizontalContentAlignment="Center" Width="422" Background="{DynamicResource {x:Static SystemColors.WindowBrushKey}}" FontSize="16"/>
+        <Button Name="PB_Send" Content="SEND" HorizontalAlignment="Left" Height="80" Margin="174,786,0,0" VerticalAlignment="Top" Width="241" FontSize="36" FontWeight="Bold"/>
+        <Label Name="LB_背番号_02" Content="999" HorizontalAlignment="Left" Height="40" Margin="995,90,0,0" VerticalAlignment="Top"  HorizontalContentAlignment="Center" Width="682" Background="#FF0A0DF9" FontSize="24" Foreground="White"/>
+        <Canvas Name="Panel_11" HorizontalAlignment="Left" Height="289" Margin="217,164,0,0" VerticalAlignment="Top" Width="682" Background="{DynamicResource {x:Static SystemColors.InfoBrushKey}}">
+            <Slider HorizontalAlignment="Left" Height="188" VerticalAlignment="Top" Width="34" Background="{x:Null}" Orientation="Vertical" Maximum="40" Canvas.Left="52" Canvas.Top="91" TickPlacement="TopLeft"/>
+            <Slider HorizontalAlignment="Left" Height="188" VerticalAlignment="Top" Width="34" Background="{x:Null}" Orientation="Vertical" Maximum="40" Canvas.Left="129" Canvas.Top="91" TickPlacement="TopLeft"/>
+            <Slider HorizontalAlignment="Left" Height="188" VerticalAlignment="Top" Width="34" Background="{x:Null}" Orientation="Vertical" Maximum="40" Canvas.Left="222" Canvas.Top="91" TickPlacement="TopLeft"/>
+            <TextBox Name="PB_1_11" Height="38" Canvas.Left="40" TextWrapping="Wrap" Text="40" Canvas.Top="53" Width="56" HorizontalContentAlignment="Center"  FontSize="24"/>
+            <TextBox Name="PB_2_11" Height="38" Canvas.Left="119" TextWrapping="Wrap" Text="40" Canvas.Top="53" Width="55" HorizontalContentAlignment="Center"  FontSize="24"/>
+            <TextBox Name="PB_3_11" Height="38" Canvas.Left="210" TextWrapping="Wrap" Text="40" Canvas.Top="53" Width="55" HorizontalContentAlignment="Center"  FontSize="24"/>
+            <Button Name="PBD01_11" Content="10" HorizontalAlignment="Left" Height="35" VerticalAlignment="Top" Width="107" FontSize="16" Canvas.Left="398" Canvas.Top="52"/>
+            <Label Name="LB_減点01_11" Content="Repeat" HorizontalAlignment="Left" Height="28" VerticalAlignment="Top" Width="107" HorizontalContentAlignment="Center" Background="#FF4FF64B" FontSize="16" Canvas.Left="398" Canvas.Top="18"/>
+            <Button Name="PBD02_11" Content="10" HorizontalAlignment="Left" Height="35" VerticalAlignment="Top" Width="107" FontSize="16" Canvas.Left="537" Canvas.Top="52"/>
+            <Label Name="LB_減点02_11" Content="Bite" HorizontalAlignment="Left" Height="28" VerticalAlignment="Top" Width="107" HorizontalContentAlignment="Center" Background="#FF4FF64B" FontSize="16" Canvas.Left="537" Canvas.Top="18"/>
+            <Button Name="PBD03_11" Content="10" HorizontalAlignment="Left" Height="35" VerticalAlignment="Top" Width="107" FontSize="16" Canvas.Left="398" Canvas.Top="141"/>
+            <Label Name="LB_減点03_11" Content="Crash" HorizontalAlignment="Left" Height="28" VerticalAlignment="Top" Width="107" HorizontalContentAlignment="Center" Background="#FF4FF64B" FontSize="16" Canvas.Left="398" Canvas.Top="108"/>
+            <Button Name="PBD04_11" Content="10" HorizontalAlignment="Left" Height="35" VerticalAlignment="Top" Width="107" FontSize="16" Canvas.Left="537" Canvas.Top="141"/>
+            <Label Name="LB_減点04_11" Content="Misbehavior" HorizontalAlignment="Left" Height="28" VerticalAlignment="Top" Width="107" HorizontalContentAlignment="Center" Background="#FF4FF64B" FontSize="16" Canvas.Left="537" Canvas.Top="108"/>
+            <Button Name="PBD05_11" Content="10" HorizontalAlignment="Left" Height="35" VerticalAlignment="Top" Width="107" FontSize="16" Canvas.Left="398" Canvas.Top="233"/>
+            <Label Name="LB_減点05_11" Content="LOST" HorizontalAlignment="Left" Height="28" VerticalAlignment="Top" Width="107" HorizontalContentAlignment="Center" Background="#FF4FF64B" FontSize="16" Canvas.Left="398" Canvas.Top="199"/>
+            <Button Name="PBD06_11" Content="10" HorizontalAlignment="Left" Height="35" VerticalAlignment="Top" Width="107" FontSize="16" Canvas.Left="537" Canvas.Top="233"/>
+            <Label Name="LB_減点06_11" Content="Surprise" HorizontalAlignment="Left" Height="28" VerticalAlignment="Top" Width="107" HorizontalContentAlignment="Center" Background="#FF4FF64B" FontSize="16" Canvas.Left="537" Canvas.Top="199"/>
+            <Label Name="LB_PCS_01_11" Content="技術" HorizontalAlignment="Left" VerticalAlignment="Top" FontSize="24" Background="#FFFF8000" Height="40" Canvas.Left="40" Canvas.Top="6" RenderTransformOrigin="4.894,5.035"/>
+            <Label Name="LB_PCS_02_11" Content="表現" HorizontalAlignment="Left" VerticalAlignment="Top" FontSize="24" Background="#FFFF8000" Height="40" Canvas.Left="119" Canvas.Top="6"/>
+            <Label Name="LB_PCS_03_11" Content="総合性" HorizontalAlignment="Left" VerticalAlignment="Top" FontSize="24" Background="#FFFF8000" Height="40" Canvas.Left="197" Canvas.Top="6"/>
+            <TextBox x:Name="PB_4_11" Height="38" Canvas.Left="310" TextWrapping="Wrap" Text="40" Canvas.Top="53" Width="55" HorizontalContentAlignment="Center"  FontSize="24"/>
+            <Label x:Name="LB_PCS_04_11" Content="総合性" HorizontalAlignment="Left" VerticalAlignment="Top" FontSize="24" Background="#FFFF8000" Height="40" Canvas.Left="298" Canvas.Top="6"/>
+            <Label x:Name="LB_Total_11" Content="技術" HorizontalAlignment="Left" VerticalAlignment="Top" FontSize="24" Background="#FFFF8000" Height="40" Canvas.Left="298" Canvas.Top="187" RenderTransformOrigin="4.894,5.035"/>
+        </Canvas>
+        <Label Name="LB_背番号_01" Content="999" HorizontalAlignment="Left" Height="40" Margin="217,90,0,0" VerticalAlignment="Top"  HorizontalContentAlignment="Center" Width="682" Background="#FFF92C0A" FontSize="24" Foreground="White"/>
+        <Label Name="LB_1R" Content="1R" HorizontalAlignment="Left" Margin="115,281,0,0" VerticalAlignment="Top" FontSize="48"/>
+        <Label Name="LB_2R" Content="2R" HorizontalAlignment="Left" Margin="115,595,0,0" VerticalAlignment="Top" FontSize="48"/>
+        <Canvas Name="Panel_12" HorizontalAlignment="Left" Height="289" Margin="995,164,0,0" VerticalAlignment="Top" Width="682" Background="{DynamicResource {x:Static SystemColors.InfoBrushKey}}">
+            <Slider HorizontalAlignment="Left" Height="188" VerticalAlignment="Top" Width="34" Background="{x:Null}" Orientation="Vertical" Maximum="40" Canvas.Left="52" Canvas.Top="91" TickPlacement="TopLeft"/>
+            <Slider HorizontalAlignment="Left" Height="188" VerticalAlignment="Top" Width="34" Background="{x:Null}" Orientation="Vertical" Maximum="40" Canvas.Left="129" Canvas.Top="91" TickPlacement="TopLeft"/>
+            <Slider HorizontalAlignment="Left" Height="188" VerticalAlignment="Top" Width="34" Background="{x:Null}" Orientation="Vertical" Maximum="40" Canvas.Left="222" Canvas.Top="91" TickPlacement="TopLeft"/>
+            <TextBox Name="PB_1_12" Height="38" Canvas.Left="40" TextWrapping="Wrap" Text="40" Canvas.Top="53" Width="56" HorizontalContentAlignment="Center"  FontSize="24"/>
+            <TextBox Name="PB_2_12" Height="38" Canvas.Left="119" TextWrapping="Wrap" Text="40" Canvas.Top="53" Width="55" HorizontalContentAlignment="Center"  FontSize="24"/>
+            <TextBox Name="PB_3_12" Height="38" Canvas.Left="210" TextWrapping="Wrap" Text="40" Canvas.Top="53" Width="55" HorizontalContentAlignment="Center"  FontSize="24"/>
+            <Button Name="PBD01_12" Content="10" HorizontalAlignment="Left" Height="35" VerticalAlignment="Top" Width="107" FontSize="16" Canvas.Left="398" Canvas.Top="52"/>
+            <Label Name="LB_減点01_12" Content="Repeat" HorizontalAlignment="Left" Height="28" VerticalAlignment="Top" Width="107" HorizontalContentAlignment="Center" Background="#FF4FF64B" FontSize="16" Canvas.Left="398" Canvas.Top="18"/>
+            <Button Name="PBD02_12" Content="10" HorizontalAlignment="Left" Height="35" VerticalAlignment="Top" Width="107" FontSize="16" Canvas.Left="537" Canvas.Top="52"/>
+            <Label Name="LB_減点02_12" Content="Bite" HorizontalAlignment="Left" Height="28" VerticalAlignment="Top" Width="107" HorizontalContentAlignment="Center" Background="#FF4FF64B" FontSize="16" Canvas.Left="537" Canvas.Top="18"/>
+            <Button Name="PBD03_12" Content="10" HorizontalAlignment="Left" Height="35" VerticalAlignment="Top" Width="107" FontSize="16" Canvas.Left="398" Canvas.Top="141"/>
+            <Label Name="LB_減点03_12" Content="Crash" HorizontalAlignment="Left" Height="28" VerticalAlignment="Top" Width="107" HorizontalContentAlignment="Center" Background="#FF4FF64B" FontSize="16" Canvas.Left="398" Canvas.Top="108"/>
+            <Button Name="PBD04_12" Content="10" HorizontalAlignment="Left" Height="35" VerticalAlignment="Top" Width="107" FontSize="16" Canvas.Left="537" Canvas.Top="141"/>
+            <Label Name="LB_減点04_12" Content="Misbehavior" HorizontalAlignment="Left" Height="28" VerticalAlignment="Top" Width="107" HorizontalContentAlignment="Center" Background="#FF4FF64B" FontSize="16" Canvas.Left="537" Canvas.Top="108"/>
+            <Button Name="PBD05_12" Content="10" HorizontalAlignment="Left" Height="35" VerticalAlignment="Top" Width="107" FontSize="16" Canvas.Left="398" Canvas.Top="233"/>
+            <Label Name="LB_減点05_12" Content="LOST" HorizontalAlignment="Left" Height="28" VerticalAlignment="Top" Width="107" HorizontalContentAlignment="Center" Background="#FF4FF64B" FontSize="16" Canvas.Left="398" Canvas.Top="199"/>
+            <Button Name="PBD06_12" Content="10" HorizontalAlignment="Left" Height="35" VerticalAlignment="Top" Width="107" FontSize="16" Canvas.Left="537" Canvas.Top="233"/>
+            <Label Name="LB_減点06_12" Content="Surprise" HorizontalAlignment="Left" Height="28" VerticalAlignment="Top" Width="107" HorizontalContentAlignment="Center" Background="#FF4FF64B" FontSize="16" Canvas.Left="537" Canvas.Top="199"/>
+            <Label Name="LB_PCS_01_12" Content="技術" HorizontalAlignment="Left" VerticalAlignment="Top" FontSize="24" Background="#FFFF8000" Height="40" Canvas.Left="40" Canvas.Top="6"/>
+            <Label Name="LB_PCS_02_12" Content="表現" HorizontalAlignment="Left" VerticalAlignment="Top" FontSize="24" Background="#FFFF8000" Height="40" Canvas.Left="119" Canvas.Top="6"/>
+            <Label Name="LB_PCS_03_12" Content="総合性" HorizontalAlignment="Left" VerticalAlignment="Top" FontSize="24" Background="#FFFF8000" Height="40" Canvas.Left="197" Canvas.Top="6"/>
+            <TextBox x:Name="PB_4_12" Height="38" Canvas.Left="308" TextWrapping="Wrap" Text="40" Canvas.Top="52" Width="55" HorizontalContentAlignment="Center"  FontSize="24"/>
+            <Label x:Name="LB_PCS_04_12" Content="総合性" HorizontalAlignment="Left" VerticalAlignment="Top" FontSize="24" Background="#FFFF8000" Height="40" Canvas.Left="295" Canvas.Top="6"/>
+            <Label x:Name="LB_Total_12" Content="技術" HorizontalAlignment="Left" VerticalAlignment="Top" FontSize="24" Background="#FFFF8000" Height="40" Canvas.Left="295" Canvas.Top="202"/>
+        </Canvas>
+        <Canvas Name="Panel_21" HorizontalAlignment="Left" Height="289" Margin="217,472,0,0" VerticalAlignment="Top" Width="682" Background="{DynamicResource {x:Static SystemColors.InfoBrushKey}}">
+            <Slider HorizontalAlignment="Left" Height="188" VerticalAlignment="Top" Width="34" Background="{x:Null}" Orientation="Vertical" Maximum="40" Canvas.Left="52" Canvas.Top="91" TickPlacement="TopLeft"/>
+            <Slider HorizontalAlignment="Left" Height="188" VerticalAlignment="Top" Width="34" Background="{x:Null}" Orientation="Vertical" Maximum="40" Canvas.Left="129" Canvas.Top="91" TickPlacement="TopLeft"/>
+            <Slider HorizontalAlignment="Left" Height="188" VerticalAlignment="Top" Width="34" Background="{x:Null}" Orientation="Vertical" Maximum="40" Canvas.Left="222" Canvas.Top="91" TickPlacement="TopLeft"/>
+            <TextBox Name="PB_1_21" Height="38" Canvas.Left="40" TextWrapping="Wrap" Text="40" Canvas.Top="53" Width="56" HorizontalContentAlignment="Center"  FontSize="24"/>
+            <TextBox Name="PB_2_21" Height="38" Canvas.Left="119" TextWrapping="Wrap" Text="40" Canvas.Top="53" Width="55" HorizontalContentAlignment="Center"  FontSize="24"/>
+            <TextBox Name="PB_3_21" Height="38" Canvas.Left="210" TextWrapping="Wrap" Text="40" Canvas.Top="53" Width="55" HorizontalContentAlignment="Center"  FontSize="24"/>
+            <Button Name="PBD01_21" Content="10" HorizontalAlignment="Left" Height="35" VerticalAlignment="Top" Width="107" FontSize="16" Canvas.Left="398" Canvas.Top="52"/>
+            <Label Name="LB_減点01_21" Content="Repeat" HorizontalAlignment="Left" Height="28" VerticalAlignment="Top" Width="107" HorizontalContentAlignment="Center" Background="#FF4FF64B" FontSize="16" Canvas.Left="398" Canvas.Top="18"/>
+            <Button Name="PBD02_21" Content="10" HorizontalAlignment="Left" Height="35" VerticalAlignment="Top" Width="107" FontSize="16" Canvas.Left="537" Canvas.Top="52"/>
+            <Label Name="LB_減点02_21" Content="Bite" HorizontalAlignment="Left" Height="28" VerticalAlignment="Top" Width="107" HorizontalContentAlignment="Center" Background="#FF4FF64B" FontSize="16" Canvas.Left="537" Canvas.Top="18"/>
+            <Button Name="PBD03_21" Content="10" HorizontalAlignment="Left" Height="35" VerticalAlignment="Top" Width="107" FontSize="16" Canvas.Left="398" Canvas.Top="141"/>
+            <Label Name="LB_減点03_21" Content="Crash" HorizontalAlignment="Left" Height="28" VerticalAlignment="Top" Width="107" HorizontalContentAlignment="Center" Background="#FF4FF64B" FontSize="16" Canvas.Left="398" Canvas.Top="108"/>
+            <Button Name="PBD04_21" Content="10" HorizontalAlignment="Left" Height="35" VerticalAlignment="Top" Width="107" FontSize="16" Canvas.Left="537" Canvas.Top="141"/>
+            <Label Name="LB_減点04_21" Content="Misbehavior" HorizontalAlignment="Left" Height="28" VerticalAlignment="Top" Width="107" HorizontalContentAlignment="Center" Background="#FF4FF64B" FontSize="16" Canvas.Left="537" Canvas.Top="108"/>
+            <Button Name="PBD05_21" Content="10" HorizontalAlignment="Left" Height="35" VerticalAlignment="Top" Width="107" FontSize="16" Canvas.Left="398" Canvas.Top="233"/>
+            <Label Name="LB_減点05_21" Content="LOST" HorizontalAlignment="Left" Height="28" VerticalAlignment="Top" Width="107" HorizontalContentAlignment="Center" Background="#FF4FF64B" FontSize="16" Canvas.Left="398" Canvas.Top="199"/>
+            <Button Name="PBD06_21" Content="10" HorizontalAlignment="Left" Height="35" VerticalAlignment="Top" Width="107" FontSize="16" Canvas.Left="537" Canvas.Top="233"/>
+            <Label Name="LB_減点06_21" Content="Surprise" HorizontalAlignment="Left" Height="28" VerticalAlignment="Top" Width="107" HorizontalContentAlignment="Center" Background="#FF4FF64B" FontSize="16" Canvas.Left="537" Canvas.Top="199"/>
+            <Label Name="LB_PCS_01_21" Content="技術" HorizontalAlignment="Left" VerticalAlignment="Top" FontSize="24" Background="#FFFF8000" Height="40" Canvas.Left="40" Canvas.Top="6"/>
+            <Label Name="LB_PCS_02_21" Content="表現" HorizontalAlignment="Left" VerticalAlignment="Top" FontSize="24" Background="#FFFF8000" Height="40" Canvas.Left="119" Canvas.Top="6"/>
+            <Label Name="LB_PCS_03_21" Content="総合性" HorizontalAlignment="Left" VerticalAlignment="Top" FontSize="24" Background="#FFFF8000" Height="40" Canvas.Left="197" Canvas.Top="6"/>
+            <TextBox x:Name="PB_4_21" Height="38" Canvas.Left="309" TextWrapping="Wrap" Text="40" Canvas.Top="53" Width="55" HorizontalContentAlignment="Center"  FontSize="24"/>
+            <Label x:Name="LB_PCS_04_21" Content="総合性" HorizontalAlignment="Left" VerticalAlignment="Top" FontSize="24" Background="#FFFF8000" Height="40" Canvas.Left="297" Canvas.Top="6"/>
+            <Label x:Name="LB_Total_21" Content="技術" HorizontalAlignment="Left" VerticalAlignment="Top" FontSize="24" Background="#FFFF8000" Height="40" Canvas.Left="306" Canvas.Top="168"/>
+        </Canvas>
+        <Canvas Name="Panel_22" HorizontalAlignment="Left" Height="289" Margin="995,472,0,0" VerticalAlignment="Top" Width="682" Background="{DynamicResource {x:Static SystemColors.InfoBrushKey}}">
+            <Slider HorizontalAlignment="Left" Height="188" VerticalAlignment="Top" Width="34" Background="{x:Null}" Orientation="Vertical" Maximum="40" Canvas.Left="52" Canvas.Top="91" TickPlacement="TopLeft"/>
+            <Slider HorizontalAlignment="Left" Height="188" VerticalAlignment="Top" Width="34" Background="{x:Null}" Orientation="Vertical" Maximum="40" Canvas.Left="129" Canvas.Top="91" TickPlacement="TopLeft"/>
+            <Slider HorizontalAlignment="Left" Height="188" VerticalAlignment="Top" Width="34" Background="{x:Null}" Orientation="Vertical" Maximum="40" Canvas.Left="222" Canvas.Top="91" TickPlacement="TopLeft"/>
+            <TextBox Name="PB_1_22" Height="38" Canvas.Left="40" TextWrapping="Wrap" Text="40" Canvas.Top="53" Width="56" HorizontalContentAlignment="Center"  FontSize="24"/>
+            <TextBox Name="PB_2_22" Height="38" Canvas.Left="119" TextWrapping="Wrap" Text="40" Canvas.Top="53" Width="55" HorizontalContentAlignment="Center"  FontSize="24"/>
+            <TextBox Name="PB_3_22" Height="38" Canvas.Left="210" TextWrapping="Wrap" Text="40" Canvas.Top="53" Width="55" HorizontalContentAlignment="Center"  FontSize="24"/>
+            <Button Name="PBD01_22" Content="10" HorizontalAlignment="Left" Height="35" VerticalAlignment="Top" Width="107" FontSize="16" Canvas.Left="398" Canvas.Top="52"/>
+            <Label Name="LB_減点01_22" Content="Repeat" HorizontalAlignment="Left" Height="28" VerticalAlignment="Top" Width="107" HorizontalContentAlignment="Center" Background="#FF4FF64B" FontSize="16" Canvas.Left="398" Canvas.Top="18"/>
+            <Button Name="PBD02_22" Content="10" HorizontalAlignment="Left" Height="35" VerticalAlignment="Top" Width="107" FontSize="16" Canvas.Left="537" Canvas.Top="52"/>
+            <Label Name="LB_減点02_22" Content="Bite" HorizontalAlignment="Left" Height="28" VerticalAlignment="Top" Width="107" HorizontalContentAlignment="Center" Background="#FF4FF64B" FontSize="16" Canvas.Left="537" Canvas.Top="18"/>
+            <Button Name="PBD03_22" Content="10" HorizontalAlignment="Left" Height="35" VerticalAlignment="Top" Width="107" FontSize="16" Canvas.Left="398" Canvas.Top="141"/>
+            <Label Name="LB_減点03_22" Content="Crash" HorizontalAlignment="Left" Height="28" VerticalAlignment="Top" Width="107" HorizontalContentAlignment="Center" Background="#FF4FF64B" FontSize="16" Canvas.Left="398" Canvas.Top="108"/>
+            <Button Name="PBD04_22" Content="10" HorizontalAlignment="Left" Height="35" VerticalAlignment="Top" Width="107" FontSize="16" Canvas.Left="537" Canvas.Top="141"/>
+            <Label Name="LB_減点04_22" Content="Misbehavior" HorizontalAlignment="Left" Height="28" VerticalAlignment="Top" Width="107" HorizontalContentAlignment="Center" Background="#FF4FF64B" FontSize="16" Canvas.Left="537" Canvas.Top="108"/>
+            <Button Name="PBD05_22" Content="10" HorizontalAlignment="Left" Height="35" VerticalAlignment="Top" Width="107" FontSize="16" Canvas.Left="398" Canvas.Top="233"/>
+            <Label Name="LB_減点05_22" Content="LOST" HorizontalAlignment="Left" Height="28" VerticalAlignment="Top" Width="107" HorizontalContentAlignment="Center" Background="#FF4FF64B" FontSize="16" Canvas.Left="398" Canvas.Top="199"/>
+            <Button Name="PBD06_22" Content="10" HorizontalAlignment="Left" Height="35" VerticalAlignment="Top" Width="107" FontSize="16" Canvas.Left="537" Canvas.Top="233"/>
+            <Label Name="LB_減点06_22" Content="Surprise" HorizontalAlignment="Left" Height="28" VerticalAlignment="Top" Width="107" HorizontalContentAlignment="Center" Background="#FF4FF64B" FontSize="16" Canvas.Left="537" Canvas.Top="199"/>
+            <Label Name="LB_PCS_01_22" Content="技術" HorizontalAlignment="Left" VerticalAlignment="Top" FontSize="24" Background="#FFFF8000" Height="40" Canvas.Left="40" Canvas.Top="6"/>
+            <Label Name="LB_PCS_02_22" Content="表現" HorizontalAlignment="Left" VerticalAlignment="Top" FontSize="24" Background="#FFFF8000" Height="40" Canvas.Left="119" Canvas.Top="6"/>
+            <Label Name="LB_PCS_03_22" Content="総合性" HorizontalAlignment="Left" VerticalAlignment="Top" FontSize="24" Background="#FFFF8000" Height="40" Canvas.Left="197" Canvas.Top="6"/>
+            <TextBox x:Name="PB_4_22" Height="38" Canvas.Left="309" TextWrapping="Wrap" Text="40" Canvas.Top="53" Width="55" HorizontalContentAlignment="Center"  FontSize="24"/>
+            <Label x:Name="LB_PCS_04_22" Content="総合性" HorizontalAlignment="Left" VerticalAlignment="Top" FontSize="24" Background="#FFFF8000" Height="40" Canvas.Left="297" Canvas.Top="6"/>
+            <Label x:Name="LB_Total_22" Content="技術" HorizontalAlignment="Left" VerticalAlignment="Top" FontSize="24" Background="#FFFF8000" Height="40" Canvas.Left="309" Canvas.Top="187"/>
+        </Canvas>
+        <Label Name="LB_タイマー" Content="P 99:99" HorizontalContentAlignment="Center" VerticalContentAlignment="Center"  HorizontalAlignment="Left" Height="80" Margin="543,786,0,0" VerticalAlignment="Top" Width="208" FontSize="36" Background="#FF33ACF6" FontWeight="Bold"/>
+        <Button Name ="PB_HELP" Content="HELP" HorizontalAlignment="Left" Height="80" Margin="977,786,0,0" VerticalAlignment="Top" Width="237" Background="#FFF3ACAC" FontSize="36"/>
+
+    </Grid>
+</Window>
